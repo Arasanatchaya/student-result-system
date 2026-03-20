@@ -1,0 +1,96 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #36d1dc, #5b86e5);
+    margin: 0;
+
+   display: flex;
+    justify-content: center;
+    align-items: flex-start;  
+    
+    min-height: 100vh;       
+    padding: 20px;   
+}
+
+
+form {
+    background: #ffffff;
+    padding: 20px 25px;
+    border-radius: 12px;
+    width: 320px;
+    border: 2px solid #5b86e5;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+
+form div {
+    margin-bottom: 10px;
+}
+
+
+label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 7px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+}
+
+
+input:focus {
+    outline: none;
+    border: 2px solid #36d1dc;
+}
+
+
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background: #36d1dc;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+
+input[type="submit"]:hover {
+    background: #2bb8c2;
+}
+
+
+
+.result-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 350px;
+    margin: 50px auto;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.pass {
+    color: green;
+    font-weight: bold;
+}
+
+.fail {
+    color: red;
+    font-weight: bold;
+}
